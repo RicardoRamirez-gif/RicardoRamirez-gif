@@ -266,8 +266,6 @@ physical engineering perspective.
   **Building software that connects data, geography,
   engineering, and real-world decision-making.**
 
-  <i>"Engineering is the closest thing to magic that exists in the world."</i>
-
   <br/><br/>
 
   <img src="https://komarev.com/ghpvc/?username=RicardoRamirez-gif&color=36BCF7&style=flat-square&label=Profile+Views" alt="Profile Views" />
